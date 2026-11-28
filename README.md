@@ -3,7 +3,10 @@
   GitHub Profile README
   Rizki Arif Saifudin
 -->
-<img width="240" height="180" alt="api" src="./api.gif" />
+
+<p align="center">
+  <img width="240" height="180" alt="API" src="./api.gif" />
+</p>
 
 <h1 align="center">Hi, I'm Rizki Arif Saifudin</h1>
 
@@ -13,12 +16,15 @@
   Universitas Jenderal Soedirman · Indonesia
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/rizki-arif-saifudin">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:rizkiarifsaifudin@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://instagram.com/rifuu_5">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
 
@@ -74,10 +80,10 @@ A collection of personal projects, technical explorations, and academic work.
 
 | Project | Description |
 |:---|:---|
-| **<a href="https://github.com/Rifuuwu/aws-cloud-infrastructure-lab"> AWS Infrastructure Portfolio** | Hands-on exploration of cloud infrastructure, networking, and infrastructure provisioning using Terraform. |
+| **<a href="https://github.com/Rifuuwu/aws-cloud-infrastructure-lab">AWS Infrastructure Portfolio</a>** | Hands-on exploration of cloud infrastructure, networking, and infrastructure provisioning using Terraform. |
 | **Homelab & Networking** | Personal exploration of virtualization, Linux systems, network configuration, and self-hosted environments. |
-| **<a href="https://github.com/Rifuuwu/Pachelo"> Pachelo Scanner** | Web-based Intrusion Detection System using machine learning for Apache log anomaly classification. |
-| **<a href="https://github.com/Rifuuwu/nerv-watch"> NERV Companion** | ESP32-S3-based embedded desktop companion with a custom LVGL interface. |
+| **<a href="https://github.com/Rifuuwu/Pachelo">Pachelo Scanner</a>** | Web-based Intrusion Detection System using machine learning for Apache log anomaly classification. |
+| **<a href="https://github.com/Rifuuwu/nerv-watch">NERV Companion</a>** | ESP32-S3-based embedded desktop companion with a custom LVGL interface. |
 
 > More projects and technical documentation will be added as development progresses.
 
@@ -85,11 +91,14 @@ A collection of personal projects, technical explorations, and academic work.
 
 Interested in networking, infrastructure, Linux, and cloud technologies? Feel free to connect or reach out.
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/rizki-arif-saifudin">
-    <img src="https://img.shields.io/badge/LinkedIn-Rizki_Arif_Saifudin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:rizkiarifsaifudin@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-rizkiarifsaifudin%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://instagram.com/rifuu_5">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
